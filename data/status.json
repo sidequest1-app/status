@@ -1,12 +1,12 @@
 {
- "stand": "2026-12-10T12:11:34.159Z",
+ "stand": "2026-12-10T12:21:33.819Z",
  "intervall_minuten": 10,
  "ziele": {
   "portal": {
    "name": "Portal (Website und Beta)",
    "ok": true,
    "seit": "2026-11-17T19:49:19.801Z",
-   "ms": 1509,
+   "ms": 1588,
    "fehler": null,
    "issue": null
   },
@@ -14,7 +14,7 @@
    "name": "API",
    "ok": true,
    "seit": "2026-11-17T19:49:19.801Z",
-   "ms": 4678,
+   "ms": 4690,
    "fehler": null,
    "issue": null
   }
