@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T09:22:45.869Z",
+ "stand": "2026-12-15T09:32:46.031Z",
  "intervall_minuten": 10,
  "ziele": {
   "portal": {
@@ -14,7 +14,7 @@
    "name": "API",
    "ok": true,
    "seit": "2026-11-17T19:49:19.801Z",
-   "ms": 4572,
+   "ms": 4646,
    "fehler": null,
    "issue": null
   }
